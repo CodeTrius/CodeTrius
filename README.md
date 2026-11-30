@@ -31,7 +31,6 @@ Projetos de automação industrial, processamento de sinais, análise de dados e
 - [meu-portfolio-angular](https://github.com/CodeTrius/meu-portfolio-angular) — Versão compilada do portfólio Angular publicada no GitHub Pages.
 - [ProjectWebsite](https://github.com/CodeTrius/ProjectWebsite) — Projetos web em Python com Flask e Django.
 - [DjangoProject](https://github.com/CodeTrius/DjangoProject) — Portfólio em Django que lista os projetos cadastrados no banco de dados.
-- [Projetos](https://github.com/CodeTrius/Projetos) — Recursos estáticos para a web, incluindo fontes MathJax e ícones de compartilhamento.
 
 ## Exercícios e utilitários
 
