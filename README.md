@@ -29,6 +29,8 @@ Projetos de automação industrial, processamento de sinais, análise de dados e
 **Prazos de entrega** — Dados de 96.470 pedidos da Olist, com atrasos por estado e tempo entre compra, postagem e entrega.
 
 [Abrir o painel interativo](https://codetrius.github.io/logistica-desempenho-entregas/) · [Ver código e metodologia](https://github.com/CodeTrius/logistica-desempenho-entregas)
+[Coleta de eletroeletrônicos](https://codetrius.github.io/logistica-estudos/#reversa) · [Frete por estado](https://codetrius.github.io/logistica-estudos/#frete) · [Pedidos cancelados](https://codetrius.github.io/logistica-estudos/#cancelamentos)
+
 
 ## Web e infraestrutura
 
