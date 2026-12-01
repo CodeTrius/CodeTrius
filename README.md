@@ -29,7 +29,7 @@ Projetos de automação industrial, processamento de sinais, análise de dados e
 - [infra-laboratorios-aws](https://github.com/CodeTrius/infra-laboratorios-aws) — Laboratório de redes na AWS com criação de VPC e inicialização de um servidor web.
 - [PortfolioPage](https://github.com/CodeTrius/PortfolioPage) — Site pessoal com apresentação, projetos e contato, publicado no GitHub Pages.
 - [meu-portfolio-angular](https://github.com/CodeTrius/meu-portfolio-angular) — Versão compilada do portfólio Angular publicada no GitHub Pages.
-- [ProjectWebsite](https://github.com/CodeTrius/ProjectWebsite) — Projetos web em Python com Flask e Django.
+- [web-projetos-flask-django](https://github.com/CodeTrius/web-projetos-flask-django) — Projetos web em Python com Flask e Django.
 - [web-portfolio-django](https://github.com/CodeTrius/web-portfolio-django) — Portfólio em Django que lista os projetos cadastrados no banco de dados.
 
 ## Exercícios e utilitários
