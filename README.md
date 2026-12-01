@@ -9,7 +9,7 @@ Projetos de automação industrial, processamento de sinais, análise de dados e
 | Projeto | O que explorar |
 |---|---|
 | [Processamento de imagens com webcam](https://github.com/CodeTrius/ProjectDSP) | [Experimente os filtros de imagem na webcam](https://codetrius.github.io/ProjectDSP/). |
-| [dados-dashboard-vendas](https://github.com/CodeTrius/dados-dashboard-vendas) | Explore o painel de vendas em Streamlit, a base CSV e as capturas dos resultados. |
+| [Vendas em Streamlit](https://github.com/CodeTrius/dados-estudos/tree/main/Python/VendasStreamlit) | Compare os valores de vendas por região, categoria e mês em 9.800 registros. |
 | [automacao-n8n](https://github.com/CodeTrius/automacao-n8n) | Consulte dois fluxos n8n documentados para captura de leads e alertas de preço. |
 
 ## Energia
@@ -25,18 +25,18 @@ Projetos de automação industrial, processamento de sinais, análise de dados e
 
 - [Monitoramento de vibração em rolamentos](https://codetrius.github.io/engenharia-monitoramento-de-vibracao/)
 
-## Dados e visualização
+## Análise de dados
 
-- [dados-estudos](https://github.com/CodeTrius/dados-estudos) — Estudos de consumo de energia, vendas e e-commerce com Python, Excel e Power BI.
-- [dados-dashboard-vendas](https://github.com/CodeTrius/dados-dashboard-vendas) — Painel de vendas em Python com Streamlit e uma base CSV para explorar os dados localmente.
+- [Estudos de energia, vendas e e-commerce](https://github.com/CodeTrius/dados-estudos) — Análises em Python, Excel e Power BI.
+- [Vendas em Streamlit](https://github.com/CodeTrius/dados-estudos/tree/main/Python/VendasStreamlit) — Aplicativo, base de exemplo e instruções para execução.
 
-## Logística
+### Logística
 
-**Prazos de entrega** — Dados de 96.470 pedidos da Olist, com atrasos por estado e tempo entre compra, postagem e entrega.
+- [Prazos de entrega](https://codetrius.github.io/logistica-desempenho-entregas/) — Tempo da compra à postagem e da postagem à entrega. [Código e metodologia](https://github.com/CodeTrius/logistica-desempenho-entregas).
+- [Frete por estado](https://codetrius.github.io/logistica-estudos/#frete) e [pedidos cancelados](https://codetrius.github.io/logistica-estudos/#cancelamentos) — Dados da Olist.
+- [Coleta de eletroeletrônicos](https://codetrius.github.io/logistica-estudos/#reversa) — Massa coletada por categoria no Reino Unido.
 
-[Abrir o painel interativo](https://codetrius.github.io/logistica-desempenho-entregas/) · [Ver código e metodologia](https://github.com/CodeTrius/logistica-desempenho-entregas)
-[Coleta de eletroeletrônicos](https://codetrius.github.io/logistica-estudos/#reversa) · [Frete por estado](https://codetrius.github.io/logistica-estudos/#frete) · [Pedidos cancelados](https://codetrius.github.io/logistica-estudos/#cancelamentos)
-
+#### Simulações
 
 - [Reposição de estoque](https://codetrius.github.io/logistica-reposicao-estoque/)
 - [Rotas de coleta em São Paulo](https://codetrius.github.io/logistica-rotas-de-coleta/)
