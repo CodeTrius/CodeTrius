@@ -1,85 +1,17 @@
-# CodeTrius
+# Kirlian Kitzinger D'Avila
 
-Projetos de automação industrial, processamento de sinais, energia, análise de dados e desenvolvimento web.
+Desenvolvo projetos de automação e instrumentação e analiso dados de energia, vibração e logística.
 
-[Visitar o portfólio](https://codetrius.github.io/PortfolioPage/)
+[Visitar o portfólio](https://codetrius.github.io/PortfolioPage/) · [Ver projetos por área](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md)
 
 ## Projetos em destaque
 
-| Projeto | O que explorar |
-|---|---|
-| [Processamento de imagens com webcam](https://github.com/CodeTrius/ProjectDSP) | [Experimente os filtros de imagem na webcam](https://codetrius.github.io/ProjectDSP/). |
-| [Prazos de entrega (Olist)](https://github.com/CodeTrius/logistica-desempenho-entregas) | [Painel de pontualidade e tempo por etapa](https://codetrius.github.io/logistica-desempenho-entregas/). |
-| [Geração solar e eólica no Nordeste](https://github.com/CodeTrius/energia-geracao-solar-eolica) | [Curvas horárias com dados de 2025 do ONS](https://codetrius.github.io/energia-geracao-solar-eolica/). |
-| [PVBR Studio](https://github.com/CodeTrius/engenharia-pvbr-studio) | Plataforma em TypeScript para projetos fotovoltaicos. |
-| [Simulador de Submarino (SubSim)](https://github.com/CodeTrius/engenharia-simulador-submarino) | Simulador de engenharia naval em C# e Unity com física 6DOF e ensaios. |
-| [automacao-n8n](https://github.com/CodeTrius/automacao-n8n) | Fluxos n8n documentados para captura de leads e alertas de preço. |
+| Projeto | Demonstração |
+| --- | --- |
+| Processamento de imagens com webcam | [Testar os filtros](https://codetrius.github.io/ProjectDSP/) |
+| Geração solar e eólica no Nordeste | [Comparar as curvas de geração](https://codetrius.github.io/energia-geracao-solar-eolica/) |
+| Prazos de entrega da Olist | [Consultar os atrasos por estado](https://codetrius.github.io/logistica-desempenho-entregas/) |
 
-## Energia
+## Catálogo
 
-- [Geração solar e eólica no Nordeste](https://codetrius.github.io/energia-geracao-solar-eolica/) ([repositório](https://github.com/CodeTrius/energia-geracao-solar-eolica)) — Curvas horárias por mês e comparação entre 16h e 20h com dados de 2025 do ONS.
-- [engenharia-pvbr-studio](https://github.com/CodeTrius/engenharia-pvbr-studio) — Plataforma web para projetos fotovoltaicos.
-- [engenharia-simulacao-fotovoltaica](https://github.com/CodeTrius/engenharia-simulacao-fotovoltaica) — Simulação fotovoltaica em Python com pvlib e Streamlit.
-- [pesquisa-simulacao-fotovoltaica](https://github.com/CodeTrius/pesquisa-simulacao-fotovoltaica) — Simulações fotovoltaicas em MATLAB com dados meteorológicos do INMET.
-
-## Engenharia, sensores e automação
-
-### Sensores e vibração
-
-- [engenharia-analise-de-vibracao](https://github.com/CodeTrius/engenharia-analise-de-vibracao) — Análise de vibração industrial no navegador, com aquisição serial de dados de sensores.
-- [Monitoramento de vibração em rolamentos](https://codetrius.github.io/engenharia-monitoramento-de-vibracao/) ([repositório](https://github.com/CodeTrius/engenharia-monitoramento-de-vibracao)) — Amplitude RMS em ensaios normais e com falha da CWRU.
-
-### Elétrica, mecânica e fabricação
-
-- [engenharia-simulacao-eletrica](https://github.com/CodeTrius/engenharia-simulacao-eletrica) — Biblioteca de simulação elétrica em .NET.
-- [engenharia-electricad-libre](https://github.com/CodeTrius/engenharia-electricad-libre) — Plugin de instalações elétricas para LibreCAD.
-- [engenharia-camara-envelhecimento-led](https://github.com/CodeTrius/engenharia-camara-envelhecimento-led) — Projeto paramétrico de câmara de envelhecimento de LEDs para corte a laser com scripts Python e esquemático.
-- [engenharia-controle-diy-3d](https://github.com/CodeTrius/engenharia-controle-diy-3d) — Carcaça 3D paramétrica de controle DIY em OpenSCAD com visualizador web offline.
-
-### FPGA e simulação
-
-- [engenharia-fpga-esp32](https://github.com/CodeTrius/engenharia-fpga-esp32) — Sistema multifuncional em FPGA Intel MAX 10 (DE10-Lite) em Verilog integrado ao ESP32 via UART.
-- [engenharia-fpga-de10-lite-vscode](https://github.com/CodeTrius/engenharia-fpga-de10-lite-vscode) — Template em Python (Amaranth HDL) para gerar Verilog, compilar no Quartus CLI e gravar na DE10-Lite.
-- [engenharia-simulador-submarino](https://github.com/CodeTrius/engenharia-simulador-submarino) — Simulador de engenharia de submarino em C# (.NET) e Unity com física naval 6DOF e oceanografia.
-
-### Automação
-
-- [automacao-n8n](https://github.com/CodeTrius/automacao-n8n) — Fluxos n8n para captura de leads com Discord e Google Sheets e alertas de preço do Bitcoin.
-- [automacao-scada](https://github.com/CodeTrius/automacao-scada) — Estudo documentado com capturas de supervisão industrial para comando de uma bomba de água.
-
-## Análise de dados e visão computacional
-
-- [Estudos de energia, vendas e e-commerce](https://codetrius.github.io/dados-estudos/) ([repositório](https://github.com/CodeTrius/dados-estudos)) — Análises em Python, Excel e Power BI, incluindo o aplicativo [Vendas em Streamlit](https://github.com/CodeTrius/dados-estudos/tree/main/Python/VendasStreamlit).
-- [dados-sinais-biomecanicos](https://github.com/CodeTrius/dados-sinais-biomecanicos) — Coleta via MQTT e análise de sinais biomecânicos em Python.
-- [dados-visao-moedas-parafusos](https://github.com/CodeTrius/dados-visao-moedas-parafusos) — Visão computacional com modelo ONNX e aplicativo .NET MAUI para identificar moedas e parafusos.
-- [Processamento de imagens com webcam](https://codetrius.github.io/ProjectDSP/) ([repositório](https://github.com/CodeTrius/ProjectDSP)) — Laboratório de processamento de imagens da webcam com filtros e detecção de bordas.
-
-### Logística
-
-- [Prazos de entrega](https://codetrius.github.io/logistica-desempenho-entregas/) ([repositório](https://github.com/CodeTrius/logistica-desempenho-entregas)) — Tempo da compra à postagem e da postagem à entrega em 96.470 pedidos da Olist.
-- [Estudos de logística](https://codetrius.github.io/logistica-estudos/) ([repositório](https://github.com/CodeTrius/logistica-estudos)) — [Frete por estado](https://codetrius.github.io/logistica-estudos/#frete), [pedidos cancelados](https://codetrius.github.io/logistica-estudos/#cancelamentos) e [coleta de eletroeletrônicos no Reino Unido](https://codetrius.github.io/logistica-estudos/#reversa).
-
-#### Simulações
-
-- [Reposição de estoque](https://codetrius.github.io/logistica-reposicao-estoque/) ([repositório](https://github.com/CodeTrius/logistica-reposicao-estoque))
-- [Rotas de coleta em São Paulo](https://codetrius.github.io/logistica-rotas-de-coleta/) ([repositório](https://github.com/CodeTrius/logistica-rotas-de-coleta))
-
-## Web e infraestrutura
-
-- [PortfolioPage](https://codetrius.github.io/PortfolioPage/) ([repositório](https://github.com/CodeTrius/PortfolioPage)) — Site pessoal com apresentação, projetos e contato, publicado no GitHub Pages.
-- [meu-portfolio-angular](https://codetrius.github.io/meu-portfolio-angular/) ([repositório](https://github.com/CodeTrius/meu-portfolio-angular)) — Versão compilada do portfólio em Angular publicada no GitHub Pages.
-- [web-agendamento-makerlab](https://github.com/CodeTrius/web-agendamento-makerlab) — Sistema web para agendamento e acompanhamento de equipamentos de laboratório.
-- [web-projetos-flask-django](https://github.com/CodeTrius/web-projetos-flask-django) — Projetos web em Python com Flask e Django.
-- [infra-laboratorios-aws](https://github.com/CodeTrius/infra-laboratorios-aws) — Laboratório de redes na AWS com criação de VPC e inicialização de um servidor web.
-- [infra-servidor-raspberry](https://github.com/CodeTrius/infra-servidor-raspberry) — Servidor local e implantação em Raspberry Pi.
-
-## Aplicativos, jogos e utilitários
-
-- [programacao-inksync](https://github.com/CodeTrius/programacao-inksync) — Caderno de notas em Flutter para Android e Windows.
-- [programacao-vaultsync](https://github.com/CodeTrius/programacao-vaultsync) — Gerenciador de credenciais em Flutter.
-- [programacao-hanbridge](https://github.com/CodeTrius/programacao-hanbridge) — Extensão para Firefox de tradução Chinês para Inglês.
-- [programacao-foguetorio](https://github.com/CodeTrius/programacao-foguetorio) — Foguetório, jogo web de reação em cadeia.
-- [programacao-cronicas-do-labirinto](https://github.com/CodeTrius/programacao-cronicas-do-labirinto) — Protótipo de RPG 2D em Godot 4 (GDScript).
-- [programacao-nuvem-volumetrica](https://github.com/CodeTrius/programacao-nuvem-volumetrica) — Demonstração de nuvem volumétrica em Godot.
-- [programacao-exercicios](https://github.com/CodeTrius/programacao-exercicios) — Coleção de exercícios e utilitários em Java e Python.
-- [programacao-estudos-ingles](https://github.com/CodeTrius/programacao-estudos-ingles) — Scripts Python para estudos de inglês.
+[Energia](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#energia) · [Engenharia e automação](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#engenharia-sensores-e-automa%C3%A7%C3%A3o) · [Análise de dados](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#an%C3%A1lise-de-dados-e-vis%C3%A3o-computacional) · [Logística](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#log%C3%ADstica) · [Web e infraestrutura](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#web-e-infraestrutura) · [Aplicativos e jogos](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#aplicativos-jogos-e-utilit%C3%A1rios)
