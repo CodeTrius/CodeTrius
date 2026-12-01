@@ -12,6 +12,10 @@ Projetos de automação industrial, processamento de sinais, análise de dados e
 | [dados-dashboard-vendas](https://github.com/CodeTrius/dados-dashboard-vendas) | Explore o painel de vendas em Streamlit, a base CSV e as capturas dos resultados. |
 | [automacao-n8n](https://github.com/CodeTrius/automacao-n8n) | Consulte dois fluxos n8n documentados para captura de leads e alertas de preço. |
 
+## Energia
+
+[Geração solar e eólica no Nordeste](https://codetrius.github.io/energia-geracao-solar-eolica/) — Curvas horárias por mês e comparação entre 16h e 20h com dados de 2025 do ONS.
+
 ## Engenharia e automação
 
 - [engenharia-analise-de-vibracao](https://github.com/CodeTrius/engenharia-analise-de-vibracao) — Análise de vibração industrial no navegador, com aquisição serial de dados de sensores.
