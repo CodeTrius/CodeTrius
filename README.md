@@ -54,12 +54,12 @@ Projetos de automação industrial, processamento de sinais, energia, análise d
 - [dados-visao-moedas-parafusos](https://github.com/CodeTrius/dados-visao-moedas-parafusos) — Visão computacional com modelo ONNX e aplicativo .NET MAUI para identificar moedas e parafusos.
 - [Processamento de imagens com webcam](https://codetrius.github.io/ProjectDSP/) ([repositório](https://github.com/CodeTrius/ProjectDSP)) — Laboratório de processamento de imagens da webcam com filtros e detecção de bordas.
 
-## Logística
+### Logística
 
 - [Prazos de entrega](https://codetrius.github.io/logistica-desempenho-entregas/) ([repositório](https://github.com/CodeTrius/logistica-desempenho-entregas)) — Tempo da compra à postagem e da postagem à entrega em 96.470 pedidos da Olist.
 - [Estudos de logística](https://codetrius.github.io/logistica-estudos/) ([repositório](https://github.com/CodeTrius/logistica-estudos)) — [Frete por estado](https://codetrius.github.io/logistica-estudos/#frete), [pedidos cancelados](https://codetrius.github.io/logistica-estudos/#cancelamentos) e [coleta de eletroeletrônicos no Reino Unido](https://codetrius.github.io/logistica-estudos/#reversa).
 
-### Simulações
+#### Simulações
 
 - [Reposição de estoque](https://codetrius.github.io/logistica-reposicao-estoque/) ([repositório](https://github.com/CodeTrius/logistica-reposicao-estoque))
 - [Rotas de coleta em São Paulo](https://codetrius.github.io/logistica-rotas-de-coleta/) ([repositório](https://github.com/CodeTrius/logistica-rotas-de-coleta))
