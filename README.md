@@ -24,6 +24,12 @@ Projetos de automação industrial, processamento de sinais, análise de dados e
 - [dados-estudos](https://github.com/CodeTrius/dados-estudos) — Estudos de consumo de energia, vendas e e-commerce com Python, Excel e Power BI.
 - [dados-dashboard-vendas](https://github.com/CodeTrius/dados-dashboard-vendas) — Painel de vendas em Python com Streamlit e uma base CSV para explorar os dados localmente.
 
+## Logística
+
+**Desempenho das entregas no e-commerce brasileiro** — Compare a pontualidade de 96.470 entregas da Olist por estado e veja quanto tempo os pedidos levaram da compra à postagem e da postagem à entrega.
+
+[Abrir o painel interativo](https://codetrius.github.io/logistica-desempenho-entregas/) · [Ver código e metodologia](https://github.com/CodeTrius/logistica-desempenho-entregas)
+
 ## Web e infraestrutura
 
 - [infra-laboratorios-aws](https://github.com/CodeTrius/infra-laboratorios-aws) — Laboratório de redes na AWS com criação de VPC e inicialização de um servidor web.
