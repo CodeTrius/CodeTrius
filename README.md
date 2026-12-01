@@ -19,6 +19,8 @@ Projetos de automação industrial, processamento de sinais, análise de dados e
 - [automacao-n8n](https://github.com/CodeTrius/automacao-n8n) — Fluxos n8n para captura de leads com Discord e Google Sheets e alertas de preço do Bitcoin.
 - [automacao-scada](https://github.com/CodeTrius/automacao-scada) — Estudo de supervisão industrial para comando de uma bomba de água.
 
+- [Monitoramento de vibração em rolamentos](https://codetrius.github.io/engenharia-monitoramento-de-vibracao/)
+
 ## Dados e visualização
 
 - [dados-estudos](https://github.com/CodeTrius/dados-estudos) — Estudos de consumo de energia, vendas e e-commerce com Python, Excel e Power BI.
@@ -31,6 +33,9 @@ Projetos de automação industrial, processamento de sinais, análise de dados e
 [Abrir o painel interativo](https://codetrius.github.io/logistica-desempenho-entregas/) · [Ver código e metodologia](https://github.com/CodeTrius/logistica-desempenho-entregas)
 [Coleta de eletroeletrônicos](https://codetrius.github.io/logistica-estudos/#reversa) · [Frete por estado](https://codetrius.github.io/logistica-estudos/#frete) · [Pedidos cancelados](https://codetrius.github.io/logistica-estudos/#cancelamentos)
 
+
+- [Reposição de estoque](https://codetrius.github.io/logistica-reposicao-estoque/)
+- [Rotas de coleta em São Paulo](https://codetrius.github.io/logistica-rotas-de-coleta/)
 
 ## Web e infraestrutura
 
