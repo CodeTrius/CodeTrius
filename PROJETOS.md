@@ -21,7 +21,7 @@
 - [Geração solar e eólica no Nordeste](https://codetrius.github.io/energia-geracao-solar-eolica/) ([repositório](https://github.com/CodeTrius/energia-geracao-solar-eolica)) — Curvas horárias por mês e comparação entre 16h e 20h com dados de 2025 do ONS.
 - [engenharia-pvbr-studio](https://github.com/CodeTrius/engenharia-pvbr-studio) — Plataforma web em TypeScript para projetos fotovoltaicos.
 - [engenharia-simulacao-fotovoltaica](https://github.com/CodeTrius/engenharia-simulacao-fotovoltaica) — Simulação fotovoltaica em Python com pvlib e Streamlit.
-- [pesquisa-simulacao-fotovoltaica](https://github.com/CodeTrius/pesquisa-simulacao-fotovoltaica) — Simulações fotovoltaicas em MATLAB com dados meteorológicos do INMET.
+- [Simulação fotovoltaica (MATLAB / INMET)](https://codetrius.github.io/pesquisa-simulacao-fotovoltaica/) ([repositório](https://github.com/CodeTrius/pesquisa-simulacao-fotovoltaica)) — Simulações fotovoltaicas em MATLAB com dados meteorológicos do INMET.
 
 ## Engenharia, sensores e automação
 
@@ -34,7 +34,7 @@
 
 - [engenharia-simulacao-eletrica](https://github.com/CodeTrius/engenharia-simulacao-eletrica) — Biblioteca de simulação elétrica em .NET.
 - [engenharia-electricad-libre](https://github.com/CodeTrius/engenharia-electricad-libre) — Plugin de instalações elétricas para LibreCAD.
-- [engenharia-camara-envelhecimento-led](https://github.com/CodeTrius/engenharia-camara-envelhecimento-led) — Projeto paramétrico de câmara de envelhecimento de LEDs para corte a laser com scripts Python e esquemático.
+- [Câmara de envelhecimento de LEDs](https://codetrius.github.io/engenharia-camara-envelhecimento-led/) ([repositório](https://github.com/CodeTrius/engenharia-camara-envelhecimento-led)) — Projeto paramétrico de câmara de envelhecimento de LEDs para corte a laser com scripts Python e esquemático.
 - [Carcaça 3D paramétrica de controle DIY](https://codetrius.github.io/engenharia-controle-diy-3d/) ([repositório](https://github.com/CodeTrius/engenharia-controle-diy-3d)) — Carcaça 3D paramétrica de controle DIY em OpenSCAD com visualizador web offline.
 
 ### FPGA e simulação
@@ -66,11 +66,11 @@
 
 ### Sinais e sensores
 
-- [dados-sinais-biomecanicos](https://github.com/CodeTrius/dados-sinais-biomecanicos) — Coleta via MQTT e análise de sinais biomecânicos em Python.
+- [Sinais biomecânicos](https://codetrius.github.io/dados-sinais-biomecanicos/) ([repositório](https://github.com/CodeTrius/dados-sinais-biomecanicos)) — Coleta via MQTT e análise de sinais biomecânicos em Python.
 
 ### Visão computacional
 
-- [dados-visao-moedas-parafusos](https://github.com/CodeTrius/dados-visao-moedas-parafusos) — Visão computacional com modelo ONNX e aplicativo .NET MAUI para identificar moedas e parafusos.
+- [Detecção de moedas e parafusos (ONNX)](https://codetrius.github.io/dados-visao-moedas-parafusos/) ([repositório](https://github.com/CodeTrius/dados-visao-moedas-parafusos)) — Visão computacional com modelo ONNX e aplicativo .NET MAUI para identificar moedas e parafusos.
 - [Processamento de imagens com webcam](https://codetrius.github.io/ProjectDSP/) ([repositório](https://github.com/CodeTrius/ProjectDSP)) — Laboratório de processamento de imagens da webcam com filtros e detecção de bordas.
 
 ### Logística
