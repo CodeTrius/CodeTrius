@@ -22,7 +22,7 @@
 
 ### Sensores e vibração
 
-- [engenharia-analise-de-vibracao](https://github.com/CodeTrius/engenharia-analise-de-vibracao) — Análise de vibração industrial no navegador, com aquisição serial de dados de sensores.
+- [Análise de vibração industrial](https://codetrius.github.io/engenharia-analise-de-vibracao/) ([repositório](https://github.com/CodeTrius/engenharia-analise-de-vibracao)) — Análise de vibração industrial no navegador, com aquisição serial de dados de sensores.
 - [Monitoramento de vibração em rolamentos](https://codetrius.github.io/engenharia-monitoramento-de-vibracao/) ([repositório](https://github.com/CodeTrius/engenharia-monitoramento-de-vibracao)) — Amplitude RMS em ensaios normais e com falha da CWRU.
 
 ### Elétrica, mecânica e fabricação
@@ -30,7 +30,7 @@
 - [engenharia-simulacao-eletrica](https://github.com/CodeTrius/engenharia-simulacao-eletrica) — Biblioteca de simulação elétrica em .NET.
 - [engenharia-electricad-libre](https://github.com/CodeTrius/engenharia-electricad-libre) — Plugin de instalações elétricas para LibreCAD.
 - [engenharia-camara-envelhecimento-led](https://github.com/CodeTrius/engenharia-camara-envelhecimento-led) — Projeto paramétrico de câmara de envelhecimento de LEDs para corte a laser com scripts Python e esquemático.
-- [engenharia-controle-diy-3d](https://github.com/CodeTrius/engenharia-controle-diy-3d) — Carcaça 3D paramétrica de controle DIY em OpenSCAD com visualizador web offline.
+- [Carcaça 3D paramétrica de controle DIY](https://codetrius.github.io/engenharia-controle-diy-3d/) ([repositório](https://github.com/CodeTrius/engenharia-controle-diy-3d)) — Carcaça 3D paramétrica de controle DIY em OpenSCAD com visualizador web offline.
 
 ### FPGA e simulação
 
@@ -81,7 +81,7 @@
 
 ### Jogos e gráficos
 
-- [programacao-foguetorio](https://github.com/CodeTrius/programacao-foguetorio) — Foguetório, jogo web de reação em cadeia.
+- [Foguetório](https://codetrius.github.io/programacao-foguetorio/) ([repositório](https://github.com/CodeTrius/programacao-foguetorio)) — Foguetório, jogo web de reação em cadeia.
 - [programacao-cronicas-do-labirinto](https://github.com/CodeTrius/programacao-cronicas-do-labirinto) — Protótipo de RPG 2D em Godot 4 (GDScript).
 - [programacao-nuvem-volumetrica](https://github.com/CodeTrius/programacao-nuvem-volumetrica) — Demonstração de nuvem volumétrica em Godot.
 
