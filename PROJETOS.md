@@ -4,7 +4,12 @@
 
 - [Energia (4)](#energia) · [tag `area-energia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-energia&type=repositories)
 - [Engenharia, sensores e automação (11)](#engenharia-sensores-e-automa%C3%A7%C3%A3o) · [tag `area-engenharia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-engenharia&type=repositories)
-- [Análise de dados e visão computacional (8)](#an%C3%A1lise-de-dados-e-vis%C3%A3o-computacional) · [tag `area-dados`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-dados&type=repositories)
+- [Análise de dados (8)](#an%C3%A1lise-de-dados) · [tag `area-dados`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-dados&type=repositories)
+  - [Consumo de energia](https://codetrius.github.io/PortfolioPage/projeto.html?area=consumo-energia)
+  - [Vendas](https://codetrius.github.io/PortfolioPage/projeto.html?area=vendas)
+  - [E-commerce](https://codetrius.github.io/PortfolioPage/projeto.html?area=ecommerce)
+  - [Sinais e sensores](https://codetrius.github.io/PortfolioPage/projeto.html?area=sinais)
+  - [Visão computacional](https://codetrius.github.io/PortfolioPage/projeto.html?area=visao)
   - [Logística (4)](#log%C3%ADstica) · [tag `area-logistica`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-logistica&type=repositories)
 - [Web e infraestrutura (6)](#web-e-infraestrutura) · [tag `area-web-infra`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-web-infra&type=repositories)
 - [Aplicativos, jogos e utilitários (8)](#aplicativos-jogos-e-utilit%C3%A1rios) · [tag `area-software`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-software&type=repositories)
@@ -43,10 +48,28 @@
 - [automacao-n8n](https://github.com/CodeTrius/automacao-n8n) — Fluxos n8n para captura de leads com Discord e Google Sheets e alertas de preço do Bitcoin.
 - [automacao-scada](https://github.com/CodeTrius/automacao-scada) — Estudo documentado com capturas de supervisão industrial para comando de uma bomba de água.
 
-## Análise de dados e visão computacional
+<a id="análise-de-dados-e-visão-computacional"></a>
 
-- [Estudos de energia, vendas e e-commerce](https://codetrius.github.io/dados-estudos/) ([repositório](https://github.com/CodeTrius/dados-estudos)) — Análises em Python, Excel e Power BI, incluindo o aplicativo [Vendas em Streamlit](https://github.com/CodeTrius/dados-estudos/tree/main/Python/VendasStreamlit).
+## Análise de dados
+
+### Consumo de energia
+
+[Consumo mensal na rede por região e classe](https://codetrius.github.io/dados-estudos/#energia) — Estudo com a planilha da EPE de 2024.
+
+### Vendas
+
+[Vendas em Excel](https://codetrius.github.io/dados-estudos/#vendas) e [painel em Streamlit](https://github.com/CodeTrius/dados-estudos/tree/main/Python/VendasStreamlit) — Dois estudos com bases distintas.
+
+### E-commerce
+
+[Pedidos entregues e ticket médio por estado](https://codetrius.github.io/dados-estudos/#ecommerce) — Análise da Olist em Power BI. Os estudos de consumo, vendas e e-commerce compartilham o repositório [dados-estudos](https://github.com/CodeTrius/dados-estudos).
+
+### Sinais e sensores
+
 - [dados-sinais-biomecanicos](https://github.com/CodeTrius/dados-sinais-biomecanicos) — Coleta via MQTT e análise de sinais biomecânicos em Python.
+
+### Visão computacional
+
 - [dados-visao-moedas-parafusos](https://github.com/CodeTrius/dados-visao-moedas-parafusos) — Visão computacional com modelo ONNX e aplicativo .NET MAUI para identificar moedas e parafusos.
 - [Processamento de imagens com webcam](https://codetrius.github.io/ProjectDSP/) ([repositório](https://github.com/CodeTrius/ProjectDSP)) — Laboratório de processamento de imagens da webcam com filtros e detecção de bordas.
 
