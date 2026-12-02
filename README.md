@@ -2,7 +2,7 @@
 
 Desenvolvo projetos de automação e instrumentação e analiso dados de energia, vibração e logística.
 
-[Visitar o portfólio](https://codetrius.github.io/PortfolioPage/) · [Ver projetos por área](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md)
+[Visitar o portfólio interativo](https://codetrius.github.io/PortfolioPage/) · [Explorar projetos por área](https://codetrius.github.io/PortfolioPage/projeto.html) · [Catálogo completo no GitHub](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md)
 
 ## Projetos em destaque
 
@@ -11,7 +11,16 @@ Desenvolvo projetos de automação e instrumentação e analiso dados de energia
 | Processamento de imagens com webcam | [Testar os filtros](https://codetrius.github.io/ProjectDSP/) |
 | Geração solar e eólica no Nordeste | [Comparar as curvas de geração](https://codetrius.github.io/energia-geracao-solar-eolica/) |
 | Prazos de entrega da Olist | [Consultar os atrasos por estado](https://codetrius.github.io/logistica-desempenho-entregas/) |
+| Simulador de Submarino (SubSim) | [Ver código e ensaios](https://github.com/CodeTrius/engenharia-simulador-submarino) |
+| PVBR Studio | [Ver plataforma fotovoltaica](https://github.com/CodeTrius/engenharia-pvbr-studio) |
 
-## Catálogo
+## Catálogo por área
 
-[Energia](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#energia) · [Engenharia e automação](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#engenharia-sensores-e-automa%C3%A7%C3%A3o) · [Análise de dados](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#an%C3%A1lise-de-dados-e-vis%C3%A3o-computacional) · [Logística](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#log%C3%ADstica) · [Web e infraestrutura](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#web-e-infraestrutura) · [Aplicativos e jogos](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#aplicativos-jogos-e-utilit%C3%A1rios)
+| Área | Projetos | No GitHub | No Portfólio | Filtro por tag |
+| --- | :---: | --- | --- | --- |
+| Energia | 4 | [Lista](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#energia) | [Cards](https://codetrius.github.io/PortfolioPage/projeto.html?area=energia) | [`area-energia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-energia&type=repositories) |
+| Engenharia e automação | 11 | [Lista](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#engenharia-sensores-e-automa%C3%A7%C3%A3o) | [Cards](https://codetrius.github.io/PortfolioPage/projeto.html?area=engenharia) | [`area-engenharia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-engenharia&type=repositories) |
+| Análise de dados e visão | 4 | [Lista](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#an%C3%A1lise-de-dados-e-vis%C3%A3o-computacional) | [Cards](https://codetrius.github.io/PortfolioPage/projeto.html?area=dados) | [`area-dados`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-dados&type=repositories) |
+| Logística | 4 | [Lista](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#log%C3%ADstica) | [Cards](https://codetrius.github.io/PortfolioPage/projeto.html?area=logistica) | [`area-logistica`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-logistica&type=repositories) |
+| Web e infraestrutura | 7 | [Lista](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#web-e-infraestrutura) | [Cards](https://codetrius.github.io/PortfolioPage/projeto.html?area=web-infra) | [`area-web-infra`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-web-infra&type=repositories) |
+| Aplicativos, jogos e utilitários | 8 | [Lista](https://github.com/CodeTrius/CodeTrius/blob/main/PROJETOS.md#aplicativos-jogos-e-utilit%C3%A1rios) | [Cards](https://codetrius.github.io/PortfolioPage/projeto.html?area=software) | [`area-software`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-software&type=repositories) |
