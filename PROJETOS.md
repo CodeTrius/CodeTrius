@@ -1,9 +1,20 @@
 # Projetos por área
 
+Índice completo dos **37 projetos públicos** (além do repositório de perfil [`CodeTrius`](https://github.com/CodeTrius/CodeTrius)), organizados por área e trilha temática. Para filtrar e buscar interativamente, acesse o [Portfólio interativo](https://codetrius.github.io/PortfolioPage/projeto.html).
+
+- [Energia (4)](#energia) · [tag `area-energia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-energia&type=repositories)
+- [Engenharia, sensores e automação (11)](#engenharia-sensores-e-automa%C3%A7%C3%A3o) · [tag `area-engenharia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-engenharia&type=repositories)
+- [Análise de dados e visão computacional (4)](#an%C3%A1lise-de-dados-e-vis%C3%A3o-computacional) · [tag `area-dados`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-dados&type=repositories)
+- [Logística (4)](#log%C3%ADstica) · [tag `area-logistica`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-logistica&type=repositories)
+- [Web e infraestrutura (6)](#web-e-infraestrutura) · [tag `area-web-infra`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-web-infra&type=repositories)
+- [Aplicativos, jogos e utilitários (8)](#aplicativos-jogos-e-utilit%C3%A1rios) · [tag `area-software`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-software&type=repositories)
+
 ## Energia
 
+### Trilha fotovoltaica e geração elétrica
+
 - [Geração solar e eólica no Nordeste](https://codetrius.github.io/energia-geracao-solar-eolica/) ([repositório](https://github.com/CodeTrius/energia-geracao-solar-eolica)) — Curvas horárias por mês e comparação entre 16h e 20h com dados de 2025 do ONS.
-- [engenharia-pvbr-studio](https://github.com/CodeTrius/engenharia-pvbr-studio) — Plataforma web para projetos fotovoltaicos.
+- [engenharia-pvbr-studio](https://github.com/CodeTrius/engenharia-pvbr-studio) — Plataforma web em TypeScript para projetos fotovoltaicos.
 - [engenharia-simulacao-fotovoltaica](https://github.com/CodeTrius/engenharia-simulacao-fotovoltaica) — Simulação fotovoltaica em Python com pvlib e Streamlit.
 - [pesquisa-simulacao-fotovoltaica](https://github.com/CodeTrius/pesquisa-simulacao-fotovoltaica) — Simulações fotovoltaicas em MATLAB com dados meteorológicos do INMET.
 
@@ -39,19 +50,21 @@
 - [dados-visao-moedas-parafusos](https://github.com/CodeTrius/dados-visao-moedas-parafusos) — Visão computacional com modelo ONNX e aplicativo .NET MAUI para identificar moedas e parafusos.
 - [Processamento de imagens com webcam](https://codetrius.github.io/ProjectDSP/) ([repositório](https://github.com/CodeTrius/ProjectDSP)) — Laboratório de processamento de imagens da webcam com filtros e detecção de bordas.
 
-### Logística
+## Logística
+
+### Desempenho e análises
 
 - [Prazos de entrega](https://codetrius.github.io/logistica-desempenho-entregas/) ([repositório](https://github.com/CodeTrius/logistica-desempenho-entregas)) — Tempo da compra à postagem e da postagem à entrega em 96.470 pedidos da Olist.
 - [Estudos de logística](https://codetrius.github.io/logistica-estudos/) ([repositório](https://github.com/CodeTrius/logistica-estudos)) — [Frete por estado](https://codetrius.github.io/logistica-estudos/#frete), [pedidos cancelados](https://codetrius.github.io/logistica-estudos/#cancelamentos) e [coleta de eletroeletrônicos no Reino Unido](https://codetrius.github.io/logistica-estudos/#reversa).
 
-#### Simulações
+### Simulações
 
-- [Reposição de estoque](https://codetrius.github.io/logistica-reposicao-estoque/) ([repositório](https://github.com/CodeTrius/logistica-reposicao-estoque))
-- [Rotas de coleta em São Paulo](https://codetrius.github.io/logistica-rotas-de-coleta/) ([repositório](https://github.com/CodeTrius/logistica-rotas-de-coleta))
+- [Reposição de estoque](https://codetrius.github.io/logistica-reposicao-estoque/) ([repositório](https://github.com/CodeTrius/logistica-reposicao-estoque)) — Comparação de políticas de estoque com vendas da Olist.
+- [Rotas de coleta em São Paulo](https://codetrius.github.io/logistica-rotas-de-coleta/) ([repositório](https://github.com/CodeTrius/logistica-rotas-de-coleta)) — Simulação de coleta em dez ecopontos de São Paulo com distâncias viárias.
 
 ## Web e infraestrutura
 
-- [PortfolioPage](https://codetrius.github.io/PortfolioPage/) ([repositório](https://github.com/CodeTrius/PortfolioPage)) — Site pessoal com apresentação, projetos e contato, publicado no GitHub Pages.
+- [PortfolioPage](https://codetrius.github.io/PortfolioPage/) ([repositório](https://github.com/CodeTrius/PortfolioPage)) — Site pessoal interativo com catálogo filtrável por área, publicado no GitHub Pages.
 - [meu-portfolio-angular](https://codetrius.github.io/meu-portfolio-angular/) ([repositório](https://github.com/CodeTrius/meu-portfolio-angular)) — Versão compilada do portfólio em Angular publicada no GitHub Pages.
 - [web-agendamento-makerlab](https://github.com/CodeTrius/web-agendamento-makerlab) — Sistema web para agendamento e acompanhamento de equipamentos de laboratório.
 - [web-projetos-flask-django](https://github.com/CodeTrius/web-projetos-flask-django) — Projetos web em Python com Flask e Django.
@@ -60,11 +73,19 @@
 
 ## Aplicativos, jogos e utilitários
 
+### Aplicativos e extensões
+
 - [programacao-inksync](https://github.com/CodeTrius/programacao-inksync) — Caderno de notas em Flutter para Android e Windows.
 - [programacao-vaultsync](https://github.com/CodeTrius/programacao-vaultsync) — Gerenciador de credenciais em Flutter.
 - [programacao-hanbridge](https://github.com/CodeTrius/programacao-hanbridge) — Extensão para Firefox de tradução Chinês para Inglês.
+
+### Jogos e gráficos
+
 - [programacao-foguetorio](https://github.com/CodeTrius/programacao-foguetorio) — Foguetório, jogo web de reação em cadeia.
 - [programacao-cronicas-do-labirinto](https://github.com/CodeTrius/programacao-cronicas-do-labirinto) — Protótipo de RPG 2D em Godot 4 (GDScript).
 - [programacao-nuvem-volumetrica](https://github.com/CodeTrius/programacao-nuvem-volumetrica) — Demonstração de nuvem volumétrica em Godot.
+
+### Exercícios e utilitários
+
 - [programacao-exercicios](https://github.com/CodeTrius/programacao-exercicios) — Coleção de exercícios e utilitários em Java e Python.
 - [programacao-estudos-ingles](https://github.com/CodeTrius/programacao-estudos-ingles) — Scripts Python para estudos de inglês.
