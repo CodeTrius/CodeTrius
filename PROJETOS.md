@@ -4,8 +4,8 @@
 
 - [Energia (4)](#energia) · [tag `area-energia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-energia&type=repositories)
 - [Engenharia, sensores e automação (11)](#engenharia-sensores-e-automa%C3%A7%C3%A3o) · [tag `area-engenharia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-engenharia&type=repositories)
-- [Análise de dados e visão computacional (4)](#an%C3%A1lise-de-dados-e-vis%C3%A3o-computacional) · [tag `area-dados`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-dados&type=repositories)
-- [Logística (4)](#log%C3%ADstica) · [tag `area-logistica`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-logistica&type=repositories)
+- [Análise de dados e visão computacional (8)](#an%C3%A1lise-de-dados-e-vis%C3%A3o-computacional) · [tag `area-dados`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-dados&type=repositories)
+  - [Logística (4)](#log%C3%ADstica) · [tag `area-logistica`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-logistica&type=repositories)
 - [Web e infraestrutura (6)](#web-e-infraestrutura) · [tag `area-web-infra`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-web-infra&type=repositories)
 - [Aplicativos, jogos e utilitários (8)](#aplicativos-jogos-e-utilit%C3%A1rios) · [tag `area-software`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-software&type=repositories)
 
@@ -50,14 +50,14 @@
 - [dados-visao-moedas-parafusos](https://github.com/CodeTrius/dados-visao-moedas-parafusos) — Visão computacional com modelo ONNX e aplicativo .NET MAUI para identificar moedas e parafusos.
 - [Processamento de imagens com webcam](https://codetrius.github.io/ProjectDSP/) ([repositório](https://github.com/CodeTrius/ProjectDSP)) — Laboratório de processamento de imagens da webcam com filtros e detecção de bordas.
 
-## Logística
+### Logística
 
-### Desempenho e análises
+#### Desempenho e análises
 
 - [Prazos de entrega](https://codetrius.github.io/logistica-desempenho-entregas/) ([repositório](https://github.com/CodeTrius/logistica-desempenho-entregas)) — Tempo da compra à postagem e da postagem à entrega em 96.470 pedidos da Olist.
 - [Estudos de logística](https://codetrius.github.io/logistica-estudos/) ([repositório](https://github.com/CodeTrius/logistica-estudos)) — [Frete por estado](https://codetrius.github.io/logistica-estudos/#frete), [pedidos cancelados](https://codetrius.github.io/logistica-estudos/#cancelamentos) e [coleta de eletroeletrônicos no Reino Unido](https://codetrius.github.io/logistica-estudos/#reversa).
 
-### Simulações
+#### Simulações
 
 - [Reposição de estoque](https://codetrius.github.io/logistica-reposicao-estoque/) ([repositório](https://github.com/CodeTrius/logistica-reposicao-estoque)) — Comparação de políticas de estoque com vendas da Olist.
 - [Rotas de coleta em São Paulo](https://codetrius.github.io/logistica-rotas-de-coleta/) ([repositório](https://github.com/CodeTrius/logistica-rotas-de-coleta)) — Simulação de coleta em dez ecopontos de São Paulo com distâncias viárias.
