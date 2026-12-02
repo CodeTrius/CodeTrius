@@ -1,9 +1,9 @@
 # Projetos por área
 
-Índice completo dos **36 projetos públicos** (além do repositório de perfil [`CodeTrius`](https://github.com/CodeTrius/CodeTrius)), organizados por área e trilha temática. Para filtrar e buscar interativamente, acesse o [Portfólio interativo](https://codetrius.github.io/PortfolioPage/projeto.html).
+Índice completo dos **39 projetos públicos** (além do repositório de perfil [`CodeTrius`](https://github.com/CodeTrius/CodeTrius)), organizados por área e trilha temática. Para filtrar e buscar interativamente, acesse o [Portfólio interativo](https://codetrius.github.io/PortfolioPage/projeto.html).
 
-- [Energia (4)](#energia) · [tag `area-energia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-energia&type=repositories)
-- [Engenharia, sensores e automação (10)](#engenharia-sensores-e-automa%C3%A7%C3%A3o) · [tag `area-engenharia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-engenharia&type=repositories)
+- [Energia (5)](#energia) · [tag `area-energia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-energia&type=repositories)
+- [Engenharia, sensores e automação (12)](#engenharia-sensores-e-automa%C3%A7%C3%A3o) · [tag `area-engenharia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-engenharia&type=repositories)
 - [Análise de dados (8)](#an%C3%A1lise-de-dados) · [tag `area-dados`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-dados&type=repositories)
   - [Consumo de energia](https://codetrius.github.io/PortfolioPage/projeto.html?area=consumo-energia)
   - [Vendas](https://codetrius.github.io/PortfolioPage/projeto.html?area=vendas)
@@ -22,6 +22,7 @@
 - [engenharia-pvbr-studio](https://github.com/CodeTrius/engenharia-pvbr-studio) — Plataforma web em TypeScript para projetos fotovoltaicos.
 - [engenharia-simulacao-fotovoltaica](https://github.com/CodeTrius/engenharia-simulacao-fotovoltaica) — Simulação fotovoltaica em Python com pvlib e Streamlit.
 - [Simulação fotovoltaica (MATLAB / INMET)](https://codetrius.github.io/pesquisa-simulacao-fotovoltaica/) ([repositório](https://github.com/CodeTrius/pesquisa-simulacao-fotovoltaica)) — Simulações fotovoltaicas em MATLAB com dados meteorológicos do INMET.
+- [Payback Solar & Lei 14.300](https://codetrius.github.io/energia-payback-solar-14300/) ([repositório](https://github.com/CodeTrius/energia-payback-solar-14300)) — Calculadora interativa de fluxo de caixa em 25 anos com escalonamento do Fio B.
 
 ## Engenharia, sensores e automação
 
@@ -29,6 +30,7 @@
 
 - [Análise de vibração industrial](https://codetrius.github.io/engenharia-analise-de-vibracao/) ([repositório](https://github.com/CodeTrius/engenharia-analise-de-vibracao)) — Análise de vibração industrial no navegador, com aquisição serial de dados de sensores.
 - [Monitoramento de vibração em rolamentos](https://codetrius.github.io/engenharia-monitoramento-de-vibracao/) ([repositório](https://github.com/CodeTrius/engenharia-monitoramento-de-vibracao)) — Amplitude RMS em ensaios normais e com falha da CWRU.
+- [Bancada de diagnóstico de rolamentos](https://codetrius.github.io/engenharia-diagnostico-rolamentos/) ([repositório](https://github.com/CodeTrius/engenharia-diagnostico-rolamentos)) — Cálculo de BPFO/BPFI/BSF/FTF, filtro passa-banda e espectro de envelope (Hilbert).
 
 ### Elétrica, mecânica e fabricação
 
@@ -45,7 +47,8 @@
 ### Automação
 
 - [automacao-n8n](https://github.com/CodeTrius/automacao-n8n) — Fluxos n8n para captura de leads com Discord e Google Sheets e alertas de preço do Bitcoin.
-- [automacao-scada](https://github.com/CodeTrius/automacao-scada) — Estudo documentado com capturas de supervisão industrial para comando de uma bomba de água.
+- [Supervisório SCADA de bomba d'água](https://codetrius.github.io/automacao-scada/) ([repositório](https://github.com/CodeTrius/automacao-scada)) — IHM/SCADA interativo no navegador com sinótico animado, intertravamentos e alarmes.
+- [Simulador de Controle PID](https://codetrius.github.io/engenharia-simulador-pid/) ([repositório](https://github.com/CodeTrius/engenharia-simulador-pid)) — Bancada interativa de controle PID e plantas industriais com resposta ao degrau e sintonia.
 
 <a id="análise-de-dados-e-visão-computacional"></a>
 
