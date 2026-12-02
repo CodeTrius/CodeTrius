@@ -1,9 +1,9 @@
 # Projetos por área
 
-Índice completo dos **37 projetos públicos** (além do repositório de perfil [`CodeTrius`](https://github.com/CodeTrius/CodeTrius)), organizados por área e trilha temática. Para filtrar e buscar interativamente, acesse o [Portfólio interativo](https://codetrius.github.io/PortfolioPage/projeto.html).
+Índice completo dos **36 projetos públicos** (além do repositório de perfil [`CodeTrius`](https://github.com/CodeTrius/CodeTrius)), organizados por área e trilha temática. Para filtrar e buscar interativamente, acesse o [Portfólio interativo](https://codetrius.github.io/PortfolioPage/projeto.html).
 
 - [Energia (4)](#energia) · [tag `area-energia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-energia&type=repositories)
-- [Engenharia, sensores e automação (11)](#engenharia-sensores-e-automa%C3%A7%C3%A3o) · [tag `area-engenharia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-engenharia&type=repositories)
+- [Engenharia, sensores e automação (10)](#engenharia-sensores-e-automa%C3%A7%C3%A3o) · [tag `area-engenharia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-engenharia&type=repositories)
 - [Análise de dados (8)](#an%C3%A1lise-de-dados) · [tag `area-dados`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-dados&type=repositories)
   - [Consumo de energia](https://codetrius.github.io/PortfolioPage/projeto.html?area=consumo-energia)
   - [Vendas](https://codetrius.github.io/PortfolioPage/projeto.html?area=vendas)
@@ -34,7 +34,6 @@
 
 - [engenharia-simulacao-eletrica](https://github.com/CodeTrius/engenharia-simulacao-eletrica) — Biblioteca de simulação elétrica em .NET.
 - [engenharia-electricad-libre](https://github.com/CodeTrius/engenharia-electricad-libre) — Plugin de instalações elétricas para LibreCAD.
-- [Câmara de envelhecimento de LEDs](https://codetrius.github.io/engenharia-camara-envelhecimento-led/) ([repositório](https://github.com/CodeTrius/engenharia-camara-envelhecimento-led)) — Projeto paramétrico de câmara de envelhecimento de LEDs para corte a laser com scripts Python e esquemático.
 - [Carcaça 3D paramétrica de controle DIY](https://codetrius.github.io/engenharia-controle-diy-3d/) ([repositório](https://github.com/CodeTrius/engenharia-controle-diy-3d)) — Carcaça 3D paramétrica de controle DIY em OpenSCAD com visualizador web offline.
 
 ### FPGA e simulação
