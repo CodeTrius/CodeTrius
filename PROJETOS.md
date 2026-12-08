@@ -1,9 +1,9 @@
 # Projetos por área
 
-Índice completo dos **39 projetos públicos** (além do repositório de perfil [`CodeTrius`](https://github.com/CodeTrius/CodeTrius)), organizados por área e trilha temática. Para filtrar e buscar interativamente, acesse o [Portfólio interativo](https://codetrius.github.io/PortfolioPage/projeto.html).
+Índice completo dos **38 repositórios públicos**, além do repositório de perfil [`CodeTrius`](https://github.com/CodeTrius/CodeTrius) (contagem em 08/12/2026), organizados por área e trilha temática. Para filtrar e buscar interativamente, acesse o [Portfólio interativo](https://codetrius.github.io/PortfolioPage/projeto.html).
 
 - [Energia (5)](#energia) · [tag `area-energia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-energia&type=repositories)
-- [Engenharia, sensores e automação (12)](#engenharia-sensores-e-automa%C3%A7%C3%A3o) · [tag `area-engenharia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-engenharia&type=repositories)
+- [Engenharia, sensores e automação (11)](#engenharia-sensores-e-automa%C3%A7%C3%A3o) · [tag `area-engenharia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-engenharia&type=repositories)
 - [Análise de dados (8)](#an%C3%A1lise-de-dados) · [tag `area-dados`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-dados&type=repositories)
   - [Consumo de energia](https://codetrius.github.io/PortfolioPage/projeto.html?area=consumo-energia)
   - [Vendas](https://codetrius.github.io/PortfolioPage/projeto.html?area=vendas)
@@ -42,7 +42,6 @@
 
 - [engenharia-fpga-esp32](https://github.com/CodeTrius/engenharia-fpga-esp32) — Sistema multifuncional em FPGA Intel MAX 10 (DE10-Lite) em Verilog integrado ao ESP32 via UART.
 - [engenharia-fpga-de10-lite-vscode](https://github.com/CodeTrius/engenharia-fpga-de10-lite-vscode) — Template em Python (Amaranth HDL) para gerar Verilog, compilar no Quartus CLI e gravar na DE10-Lite.
-- [engenharia-simulador-submarino](https://github.com/CodeTrius/engenharia-simulador-submarino) — Simulador de engenharia de submarino em C# (.NET) e Unity com física naval 6DOF e oceanografia.
 
 ### Automação
 

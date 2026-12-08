@@ -11,7 +11,7 @@ Desenvolvo projetos de automação e instrumentação e analiso dados de energia
 | Processamento de imagens com webcam | [Testar os filtros](https://codetrius.github.io/ProjectDSP/) |
 | Geração solar e eólica no Nordeste | [Comparar as curvas de geração](https://codetrius.github.io/energia-geracao-solar-eolica/) |
 | Prazos de entrega da Olist | [Consultar os atrasos por estado](https://codetrius.github.io/logistica-desempenho-entregas/) |
-| Simulador de Submarino (SubSim) | [Ver código e ensaios](https://github.com/CodeTrius/engenharia-simulador-submarino) |
+| Simulador de Submarino (SubSim) | Repositório privado |
 | PVBR Studio | [Ver plataforma fotovoltaica](https://github.com/CodeTrius/engenharia-pvbr-studio) |
 
 ## Catálogo por área
