@@ -1,9 +1,9 @@
 # Projetos por área
 
-Índice completo dos **38 repositórios públicos** (contagem em 08/12/2026) (além do repositório de perfil [`CodeTrius`](https://github.com/CodeTrius/CodeTrius)), organizados por área e trilha temática. Para filtrar e buscar interativamente, acesse o [Portfólio interativo](https://codetrius.github.io/PortfolioPage/projeto.html).
+Índice completo dos **38 repositórios públicos**, além do repositório de perfil [`CodeTrius`](https://github.com/CodeTrius/CodeTrius) (contagem em 08/12/2026), organizados por área e trilha temática. Para filtrar e buscar interativamente, acesse o [Portfólio interativo](https://codetrius.github.io/PortfolioPage/projeto.html).
 
 - [Energia (5)](#energia) · [tag `area-energia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-energia&type=repositories)
-- [Engenharia, sensores e automação (12)](#engenharia-sensores-e-automa%C3%A7%C3%A3o) · [tag `area-engenharia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-engenharia&type=repositories)
+- [Engenharia, sensores e automação (11)](#engenharia-sensores-e-automa%C3%A7%C3%A3o) · [tag `area-engenharia`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-engenharia&type=repositories)
 - [Análise de dados (8)](#an%C3%A1lise-de-dados) · [tag `area-dados`](https://github.com/search?q=user%3ACodeTrius+topic%3Aarea-dados&type=repositories)
   - [Consumo de energia](https://codetrius.github.io/PortfolioPage/projeto.html?area=consumo-energia)
   - [Vendas](https://codetrius.github.io/PortfolioPage/projeto.html?area=vendas)
